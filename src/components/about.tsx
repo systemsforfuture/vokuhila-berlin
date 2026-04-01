@@ -4,21 +4,9 @@ import Image from "next/image";
 import MotionWrapper from "./motion-wrapper";
 
 const team = [
-  {
-    name: "Marco",
-    role: "Head Barber",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
-  },
-  {
-    name: "Leo",
-    role: "Senior Stylist",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80",
-  },
-  {
-    name: "Nina",
-    role: "Color Specialist",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80",
-  },
+  { name: "Marco", role: "Head Barber", image: "/team-1.jpg" },
+  { name: "Leo", role: "Senior Stylist", image: "/team-2.jpg" },
+  { name: "Nina", role: "Color Specialist", image: "/team-3.jpg" },
 ];
 
 export default function About() {
@@ -30,13 +18,12 @@ export default function About() {
           <MotionWrapper animation="slideLeft">
             <div className="relative aspect-[4/5] overflow-hidden">
               <Image
-                src="https://images.unsplash.com/photo-1585747860019-8e8ef1e6c3bb?w=800&q=80"
+                src="/about.jpg"
                 alt="Vokuhila Barbershop Interior"
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
-              {/* Decorative gold frame */}
               <div className="absolute inset-4 border border-[#C6A55C]/20" />
             </div>
           </MotionWrapper>

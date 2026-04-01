@@ -1,23 +1,19 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
 
 export default function Hero() {
   return (
     <section className="relative h-screen w-full overflow-hidden flex items-center justify-center">
-      {/* Background Image */}
-      <div className="absolute inset-0 z-0">
-        <Image
-          src="https://images.unsplash.com/photo-1585747860019-8e8ef1e6c3bb?w=1920&q=80"
-          alt="Premium Barbershop Interior"
-          fill
-          priority
-          className="object-cover"
-          sizes="100vw"
-        />
+      {/* Background Image via CSS for reliability */}
+      <div
+        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
+        style={{
+          backgroundImage: `url('/hero-bg.jpg')`,
+        }}
+      >
         {/* Dark overlay gradient */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0A0A0A]/70 via-[#0A0A0A]/50 to-[#0A0A0A]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0A0A0A]/70 via-[#0A0A0A]/55 to-[#0A0A0A]/95" />
       </div>
 
       {/* Content */}
